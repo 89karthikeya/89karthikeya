@@ -5,7 +5,7 @@
 <h1 align="center">Hi 👋, I'm PVSS. Karthikeya</h1>
 
 <h3 align="center">
-  Computer Science Graduate | Aspiring Java & Spring Boot Developer | Exploring AI & UI/UX Design
+  Computer Science Graduate | Aspiring Java, Spring Boot & Python Developer | Exploring AI & UI/UX Design
 </h3>
 
 <p align="center">
