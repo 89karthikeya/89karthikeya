@@ -67,6 +67,21 @@
 </details>
 
 <details open>
+  <summary><strong>🐍 Python Skills</strong> (Click to expand / collapse)</summary>
+  <br />
+
+  | Area | Topics & Concepts |
+  | :--- | :--- |
+  | **Fundamentals** | Data Types, Type Casting, Operators, Strings & Slicing, Control Flow, Loops, Iterables |
+  | **Data Structures** | Lists, Tuples & Unpacking, Sets, Dictionaries, Nested Data Structures |
+  | **Functions & Functional** | Functions, Recursion, `*args` & `**kwargs`, Lambda, `map()`, `filter()`, `reduce()`, Variable Scope |
+  | **Exception & File Handling** | `try`/`except`/`else`/`finally`, Custom Exceptions, Raising Exceptions, File I/O (`r`, `w`, `a`, `x`), `with` Statement |
+  | **Modules & Packaging** | Modules, Packages (`__init__.py`), `pip`, External Libraries |
+  | **Advanced Python** | Decorators, Generators, Iterators, Context Managers, Type Hints, Dataclasses, Access Modifiers, Shallow & Deep Copy, `zip()`, `enumerate()`, `any()`/`all()` |
+
+</details>
+
+<details open>
   <summary><strong>🎨 Design Skills (UI/UX)</strong> (Click to expand / collapse)</summary>
   <br />
 
