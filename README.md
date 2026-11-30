@@ -52,7 +52,7 @@
 
 ### 🚀 Featured Projects
 
-#### 1. [Skill_Sync_Sprint](https://github.com/89karthikeya/Skill_Sync_Sprint) — *Hand-Crafted Java & Spring Boot Backend (Built Without AI)*
+#### 1. [Skill_Sync_Sprint](https://github.com/89karthikeya/Skill_Sync_Sprint) — *Hand-Crafted Java & Spring Boot Backend*
 - Purely self-written microservices backend for a mentor–learner platform using **Java 17**, **Spring Boot 3**, **Spring Cloud** (Config Server, Eureka, API Gateway), **Spring Data JPA / Hibernate**, and **RESTful APIs**.
 - Implements **Spring Security & JWT** authentication, **RabbitMQ** event-driven notifications, **Redis** caching, **Docker**, and unit tests with **JUnit 5 & Mockito**.
 - Supports mentor discovery, session booking, peer learning groups, reviews, and real-time notifications.
