@@ -18,7 +18,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **Computer Science Graduate** from Bangalore, building a strong foundation in backend development, problem solving, and user-centered design.
+- 🎓 **Computer Science Graduate** building a strong foundation in backend development, problem solving, and user-centered design.
 - ☕ Focused on **Java**, **Spring Boot**, and **AI** to build scalable, intelligent backend applications.
 - 💻 Experienced with **Python**, **SQL / DBMS**, **Object-Oriented Programming (OOP)**, and **Data Structures & Algorithms (DSA)**.
 - 🎨 Skilled in **UI/UX Design**, **Figma**, **Wireframing & Prototyping**, and **Responsive Web Design** (`HTML5` & `CSS3`).
@@ -84,12 +84,3 @@
 
 - 🏅 **Top 28 – Manipal Makeathon** — Selected among the top 28 teams/participants.
 - 🏢 **Google Bengaluru Office Visit** — Visited Google's Bengaluru office.
-
----
-
-### 📊 GitHub Activity & Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=89karthikeya&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=89karthikeya&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
-</p>
