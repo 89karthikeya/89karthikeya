@@ -50,6 +50,20 @@
 
 ---
 
+### 🚀 Featured Projects
+
+#### 1. [Skill_Sync_Sprint](https://github.com/89karthikeya/Skill_Sync_Sprint) — *Hand-Crafted Java & Spring Boot Backend (Built Without AI)*
+- Purely self-written microservices backend for a mentor–learner platform using **Java 17**, **Spring Boot 3**, **Spring Cloud** (Config Server, Eureka, API Gateway), **Spring Data JPA / Hibernate**, and **RESTful APIs**.
+- Implements **Spring Security & JWT** authentication, **RabbitMQ** event-driven notifications, **Redis** caching, **Docker**, and unit tests with **JUnit 5 & Mockito**.
+- Supports mentor discovery, session booking, peer learning groups, reviews, and real-time notifications.
+
+#### 2. [jayashree-shop](https://github.com/89karthikeya/jayashree-shop) ([Live Site](https://www.jayashree.shop/#/)) — *Full AI-Built Client E-Commerce Platform*
+- Built end-to-end as an AI-first project using **Antigravity** for development and **Google Gemini** (`@google/genai`) on the backend for a boutique fashion store client in **Hyderabad**.
+- Powered by **Firebase Auth & Cloud Firestore**, **Node.js / Express**, **React / TypeScript / Vite**, **Tailwind CSS**, **HTML / CSS / JS**, and **Razorpay** payments.
+- Security-tested and hardened with **Semgrep**, **Trivy**, **Shinobi**, **OWASP WSTG**, **NVIDIA Garak**, **Microsoft PyRIT**, **Promptfoo**, **NeMo Guardrails**, **CrowdSec**, and **SafeLine**.
+
+---
+
 ### 🎯 Interactive Skills Breakdown
 
 <details open>
@@ -58,11 +72,12 @@
 
   | Category | Skills |
   | :--- | :--- |
-  | **Backend & Core** | Java, Spring Boot *(Focus Area)*, Python, Object-Oriented Programming (OOP) |
-  | **AI & Emerging Tech** | Exploring AI Concepts & Intelligent Application Integration |
-  | **Data & Databases** | SQL, Database Management Systems (DBMS) |
+  | **Java & Spring Ecosystem** | Core Java (17+), Object-Oriented Programming (OOP), Collections, Exception Handling, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Spring Security, JWT, RESTful APIs (JSON) |
+  | **Python & AI** | Python, Google Gemini (`@google/genai`), AI-Assisted Development (Antigravity), AI/LLM Guardrails & Security |
+  | **Databases & Messaging** | SQL, DBMS, PostgreSQL / MySQL, Cloud Firestore, Redis, RabbitMQ |
+  | **Testing, Build & DevOps** | JUnit 5, Mockito, Maven, Git, GitHub, Docker, Postman |
   | **DSA & Problem Solving** | Data Structures & Algorithms (DSA), Arrays & Strings, Searching & Sorting, Functions & Recursion |
-  | **Web Fundamentals** | HTML5, CSS3, Responsive Design |
+  | **Frontend Integration** | HTML5, CSS3, JavaScript, React, Tailwind CSS, Responsive Design |
 
 </details>
 
