@@ -80,6 +80,13 @@
 
 ---
 
+### 🏆 Achievements
+
+- 🏅 **Top 28 – Manipal Makeathon** — Selected among the top 28 teams/participants.
+- 🏢 **Google Bengaluru Office Visit** — Visited Google's Bengaluru office.
+
+---
+
 ### 📊 GitHub Activity & Stats
 
 <p align="center">
